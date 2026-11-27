@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-11-28",
+  "python": "3.13.5",
+  "pytorch": "2.9.0+cpu",
+  "weights_sha256_and_size_verified": 11,
+  "tensor_only_load_and_finiteness_verified": 11,
+  "hbp_strict_state_dictionary_loads": 10,
+  "teacher_architecture_load_tested": false,
+  "full_cuda_inference_tested": false,
+  "scientific_accuracy_reproduced": false,
+  "method": "python -B verify_weights.py --load"
+}

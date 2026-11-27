@@ -7,48 +7,8 @@
     },
     {
       "file": ".gitignore",
-      "bytes": 423,
-      "sha256": "325a64762725c0884c0934178642aa708ecb90295be5aefa8f9c79419f4f4b3e"
-    },
-    {
-      "file": "INPUT_OUTPUT.md",
-      "bytes": 2945,
-      "sha256": "56c0eb1f81cc637ac8e33defb6cf092d467c709e2bf62ade1a6c93ee61800dc9"
-    },
-    {
-      "file": "LICENSE_STATUS.md",
-      "bytes": 495,
-      "sha256": "8c3bf0ceca4da1da4475cb0a370e8b39db3e02773380decfcdb52edbdee4d5bf"
-    },
-    {
-      "file": "README.md",
-      "bytes": 4628,
-      "sha256": "8e78cc3b8c7fdc48d2af7ca087ee33c16f13a06e71935b5cca2edcae610be829"
-    },
-    {
-      "file": "README_CN.md",
-      "bytes": 2872,
-      "sha256": "eb3db6cc4fdb58b56fb2a0a3a171e783000a5ca838f71ef20a8faf9a5e035dc7"
-    },
-    {
-      "file": "REPRODUCTION_SCOPE.md",
-      "bytes": 1281,
-      "sha256": "3036274734b722c6528ff386fab99c95fe49b36bb6005fccfa3275cf59ef5348"
-    },
-    {
-      "file": "SOURCE_IDENTITY.json",
-      "bytes": 956,
-      "sha256": "025d328533a22b952e0353ce1f3227ff7e77595f16049f340ede784e04d4f538"
-    },
-    {
-      "file": "TRAINING_RECIPE.md",
-      "bytes": 2759,
-      "sha256": "f59d21f11d47d5d0a38d0821d4c10017a7e0edb7933ac80b49f89bb7735235c8"
-    },
-    {
-      "file": "VERIFICATION.json",
-      "bytes": 958,
-      "sha256": "d41195b067be45ad9fa77dea0ab4e7854594da4e7a2084cc7a08a7ec3d5611e7"
+      "bytes": 561,
+      "sha256": "ab11c685e271c73a147074a65473d2ff196ffc90cd7ddaf02be662ba158c9e50"
     },
     {
       "file": "cli.py",
@@ -91,9 +51,24 @@
       "sha256": "18b81de47bae77a2d8c71cdd5a6cd7afa56846ecd0adeb422e5d802d4cb9cb4c"
     },
     {
+      "file": "INPUT_OUTPUT.md",
+      "bytes": 2945,
+      "sha256": "56c0eb1f81cc637ac8e33defb6cf092d467c709e2bf62ade1a6c93ee61800dc9"
+    },
+    {
       "file": "inputs.py",
       "bytes": 2677,
       "sha256": "84360e674ac43687e6d2272532efb5babd8be8a70cd7fa4ab35978e4e7ca7a59"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1073,
+      "sha256": "ece98191c9c5fb75bb7850244d986f76ebe742286f83935faa0bf48a68ba7442"
+    },
+    {
+      "file": "LICENSE_STATUS.md",
+      "bytes": 390,
+      "sha256": "2fbed5c410d006137bccce398cd878021072e73f118cc38d40500465c5b166f8"
     },
     {
       "file": "make_training_fixture.py",
@@ -101,14 +76,124 @@
       "sha256": "f2dc2579378fb78e8ddf2f1394c5288b1acf813738102840c353c55f6bd1386f"
     },
     {
+      "file": "pretrained/hbp/area/hbp_init0_rng0_step5400.pt",
+      "bytes": 2065467,
+      "sha256": "070a1ab3538c69ae6298cfca18f217280186dc8915ddeeb8c0dbbcbfcc2a2262"
+    },
+    {
+      "file": "pretrained/hbp/area/hbp_init1_rng3_step5400.pt",
+      "bytes": 2065467,
+      "sha256": "84fb207bf8ef63bf2c77eee3790999116f411b79943dc8ad799eeede6e400b18"
+    },
+    {
+      "file": "pretrained/hbp/area/hbp_init2_rng4_step4400.pt",
+      "bytes": 2065467,
+      "sha256": "498ae137976b983cde9cbba1b8b17ee831bbf51ff47bc9a7bf77a21e2dfa98e7"
+    },
+    {
+      "file": "pretrained/hbp/area/hbp_init3_rng2_step4400.pt",
+      "bytes": 2065467,
+      "sha256": "35e9942372cd36d19ba90787667272876ffdd4bef62a2480ff59489e4f34d454"
+    },
+    {
+      "file": "pretrained/hbp/area/hbp_init4_rng6_step4800.pt",
+      "bytes": 2065467,
+      "sha256": "6536c5254a7602f05c5484153cb07a4700606f32ce262809d38fe5926febbc7f"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init0_rng0_step4800.pt",
+      "bytes": 2065467,
+      "sha256": "012213c12edc6bda9d4e249acad8b84856bf9520b94596ac2c0e9ca4da906685"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init1_rng3_step4400.pt",
+      "bytes": 2065467,
+      "sha256": "e80c25babc5b988fafb207a308cc19cc03c0e1c408491354dd291152846f02d9"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init2_rng4_step4800.pt",
+      "bytes": 2065467,
+      "sha256": "d9607ba3e2572ed795b3d5f29cad4570aeb59fefaf65246eda435c062633060e"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init3_rng2_step6000.pt",
+      "bytes": 2065467,
+      "sha256": "bb2113f023ee3642d24c12e1b32b322e9c481d9669a1dda5093a027ffe5b9f2c"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init4_rng6_step4800.pt",
+      "bytes": 2065467,
+      "sha256": "6536c5254a7602f05c5484153cb07a4700606f32ce262809d38fe5926febbc7f"
+    },
+    {
+      "file": "pretrained/README.md",
+      "bytes": 2280,
+      "sha256": "15bb04c69f682ee5b25482100f9ef5a7f3ff28b5f21c0af3a733b4fc21698798"
+    },
+    {
+      "file": "pretrained/teacher/teacher_step7000.pt",
+      "bytes": 2119105,
+      "sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5875,
+      "sha256": "7df7f50ef49479d564a03ccc45915818dcc2395b2e391601a35094de6928c444"
+    },
+    {
+      "file": "README_CN.md",
+      "bytes": 3255,
+      "sha256": "1d00fea7417b19763d403f87a2af4c9bdea58a2de72e59e2b3d9324734f4ce24"
+    },
+    {
+      "file": "REPRODUCTION_SCOPE.md",
+      "bytes": 2058,
+      "sha256": "8870de957d9365e7df6ebe5a82bdda26f5effbffda07e405bf4d31743c8c0b92"
+    },
+    {
       "file": "requirements.txt",
       "bytes": 41,
       "sha256": "f0c5b3362a80aea06ebb2b3e7e7525be76ea0ec05428463d97bf12fce641ee69"
     },
     {
+      "file": "SOURCE_IDENTITY.json",
+      "bytes": 956,
+      "sha256": "025d328533a22b952e0353ce1f3227ff7e77595f16049f340ede784e04d4f538"
+    },
+    {
+      "file": "TEACHER_INPUT.md",
+      "bytes": 2232,
+      "sha256": "07a94713bcedf1efa50db3abbf0822327e3957f8547d06ed812994df575f5eaf"
+    },
+    {
       "file": "train_prepared.py",
       "bytes": 6754,
       "sha256": "a053d1591f0a6ba2acaf2e22481c1f2eb785fd3f81ea639655597242bce6e5ba"
+    },
+    {
+      "file": "TRAINING_RECIPE.md",
+      "bytes": 2759,
+      "sha256": "f59d21f11d47d5d0a38d0821d4c10017a7e0edb7933ac80b49f89bb7735235c8"
+    },
+    {
+      "file": "VERIFICATION.json",
+      "bytes": 958,
+      "sha256": "d41195b067be45ad9fa77dea0ab4e7854594da4e7a2084cc7a08a7ec3d5611e7"
+    },
+    {
+      "file": "verify_weights.py",
+      "bytes": 3028,
+      "sha256": "e4cf16fb9a24a3fb503063edf9a29eeb670572d4ec1a99be1daf5f25624a99b4"
+    },
+    {
+      "file": "WEIGHTS_MANIFEST.json",
+      "bytes": 4832,
+      "sha256": "58ac275510784d024c7bec7047d09541107454241d60480896c176f6bc99a5e4"
+    },
+    {
+      "file": "WEIGHTS_VERIFICATION.json",
+      "bytes": 405,
+      "sha256": "87bde31012d42a5e7df334225870137e83131ee3dab6d319aaead700e6784b9b"
     }
   ]
 }

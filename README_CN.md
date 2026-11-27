@@ -56,6 +56,17 @@ python -B train_prepared.py --manifest cases.json --output outputs/hbp_s3 --seed
 
 `--seed`传入右列真实RNG种子。显示编号只是结果展示编号，不能据此改写历史权重或训练种子。
 
-## 上传GitHub
+## Pretrained weights and license
 
-可将本目录内的全部文件作为一个仓库上传；`.gitignore`已覆盖权重、数据、日志、运行输出及本地凭据。目录包含代码、依赖和说明，实际观测及权重另行提供。软件许可证尚未指定，状态见`LICENSE_STATUS.md`。
+The repository now includes the frozen step-7000 teacher and ten HBP checkpoints,
+covering five initializations and two validation criteria. See `pretrained/README.md`
+and `WEIGHTS_MANIFEST.json` for download paths, checkpoint identities and SHA256.
+
+```sh
+python -B verify_weights.py
+python -B verify_weights.py --load
+```
+
+Code and the supplied weights use the MIT License. Real observations and prepared
+cases are not included. The matching upstream teacher architecture and generation
+code still need to be supplied; see `TEACHER_INPUT.md` for the exact boundary.

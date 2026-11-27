@@ -1,5 +1,8 @@
 # License status
 
-No project-wide software license has been selected for this source snapshot. This file does not grant an open-source license.
+The HBP code and supplied teacher/HBP weight files are distributed under the MIT
+License provided by the authors in `LICENSE`.
 
-PyTorch, NumPy and SciPy are external dependencies and retain their own upstream licenses. The repository contains no vendored baseline-author repositories or real observation archives. Data and trained-weight access/redistribution arrangements are separate from the software license. The copyright holders can add their chosen license as `LICENSE`.
+PyTorch, NumPy and SciPy remain subject to their upstream licenses. This license
+does not grant access to or redistribution rights for real satellite observations,
+prepared study cases or external materials absent from this repository.

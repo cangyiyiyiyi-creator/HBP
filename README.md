@@ -36,7 +36,7 @@ These examples check software execution and observation copying. Their synthetic
 python -B cli.py infer --input prepared_case.npz --weights selected_hbp.pt --output prediction.npz
 ```
 
-Provide a compatible HBP state dictionary and all fourteen prepared input groups described in [INPUT_OUTPUT.md](INPUT_OUTPUT.md). Weights are loaded with strict keys and `weights_only=True`. The input contains 99 channels, including frozen teacher features. Teacher generation and native satellite preprocessing precede this interface. Output `prediction` has shape 1×H×W and represents log₁₀(C), where C is tropospheric NO₂ in units of 10¹⁵ molecules cm⁻². Current retained observations K are copied exactly.
+Provide a compatible HBP state dictionary and all fourteen prepared input groups described in [INPUT_OUTPUT.md](INPUT_OUTPUT.md). Weights are loaded with strict keys and `weights_only=True`. The input contains 99 channels, including frozen teacher features. The frozen teacher checkpoint is included in `pretrained/teacher/`. Teacher feature generation and native satellite preprocessing precede this interface; their implementation is not included in this snapshot. See [TEACHER_INPUT.md](TEACHER_INPUT.md). Output `prediction` has shape 1×H×W and represents log₁₀(C), where C is tropospheric NO₂ in units of 10¹⁵ molecules cm⁻². Current retained observations K are copied exactly.
 
 ## Training
 
@@ -69,4 +69,17 @@ Paths used for generated fixtures/runs must be new. A four-update check only ver
 |`inputs.py`|Input validation, batching and synthetic tensors|
 |`make_training_fixture.py`|Tiny labeled synthetic fixture|
 
-The repository contains source and documentation. Real observations, teacher/model weights and experiment outputs are supplied separately. See [REPRODUCTION_SCOPE.md](REPRODUCTION_SCOPE.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md).
+## Pretrained weights and license
+
+The repository includes the frozen step-7000 teacher and ten HBP state dictionaries: five initializations selected by each of the log-MAE and regional-mean validation criteria. All eleven files retain their supplied bytes; exact sizes, checkpoint steps, actual RNG seeds and SHA256 values are in [WEIGHTS_MANIFEST.json](WEIGHTS_MANIFEST.json). See [the weight index](pretrained/README.md) for individual downloads.
+
+```sh
+# No PyTorch required: check all eleven files and the HBP source identity.
+python -B verify_weights.py
+# CPU: safely load all files, check finite tensors and strictly load all ten HBP models.
+python -B verify_weights.py --load
+```
+
+The teacher state dictionary is verified as a tensor archive. The original teacher architecture and feature-generation implementation are not part of this repository snapshot, so the verifier does not claim teacher forward-pass equivalence. See [TEACHER_INPUT.md](TEACHER_INPUT.md).
+
+Code and the supplied weights are distributed under the [MIT License](LICENSE). Real observations, prepared cases and experiment outputs are not included. See [REPRODUCTION_SCOPE.md](REPRODUCTION_SCOPE.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md).

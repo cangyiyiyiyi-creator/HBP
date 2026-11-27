@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "teacher": {
+    "file": "pretrained/teacher/teacher_step7000.pt",
+    "bytes": 2119105,
+    "sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a",
+    "checkpoint_step": 7000,
+    "training_budget": 7200,
+    "frozen": true,
+    "input_groups": [
+      "xs",
+      "xt",
+      "xc",
+      "extra"
+    ],
+    "latent_channels": 24
+  },
+  "hbp": [
+    {
+      "file": "pretrained/hbp/area/hbp_init0_rng0_step5400.pt",
+      "bytes": 2065467,
+      "sha256": "070a1ab3538c69ae6298cfca18f217280186dc8915ddeeb8c0dbbcbfcc2a2262",
+      "display_id": 0,
+      "training_seed": 0,
+      "checkpoint_step": 5400,
+      "selection_rule": "area",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/area/hbp_init1_rng3_step5400.pt",
+      "bytes": 2065467,
+      "sha256": "84fb207bf8ef63bf2c77eee3790999116f411b79943dc8ad799eeede6e400b18",
+      "display_id": 1,
+      "training_seed": 3,
+      "checkpoint_step": 5400,
+      "selection_rule": "area",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/area/hbp_init2_rng4_step4400.pt",
+      "bytes": 2065467,
+      "sha256": "498ae137976b983cde9cbba1b8b17ee831bbf51ff47bc9a7bf77a21e2dfa98e7",
+      "display_id": 2,
+      "training_seed": 4,
+      "checkpoint_step": 4400,
+      "selection_rule": "area",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/area/hbp_init3_rng2_step4400.pt",
+      "bytes": 2065467,
+      "sha256": "35e9942372cd36d19ba90787667272876ffdd4bef62a2480ff59489e4f34d454",
+      "display_id": 3,
+      "training_seed": 2,
+      "checkpoint_step": 4400,
+      "selection_rule": "area",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/area/hbp_init4_rng6_step4800.pt",
+      "bytes": 2065467,
+      "sha256": "6536c5254a7602f05c5484153cb07a4700606f32ce262809d38fe5926febbc7f",
+      "display_id": 4,
+      "training_seed": 6,
+      "checkpoint_step": 4800,
+      "selection_rule": "area",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init0_rng0_step4800.pt",
+      "bytes": 2065467,
+      "sha256": "012213c12edc6bda9d4e249acad8b84856bf9520b94596ac2c0e9ca4da906685",
+      "display_id": 0,
+      "training_seed": 0,
+      "checkpoint_step": 4800,
+      "selection_rule": "original",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init1_rng3_step4400.pt",
+      "bytes": 2065467,
+      "sha256": "e80c25babc5b988fafb207a308cc19cc03c0e1c408491354dd291152846f02d9",
+      "display_id": 1,
+      "training_seed": 3,
+      "checkpoint_step": 4400,
+      "selection_rule": "original",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init2_rng4_step4800.pt",
+      "bytes": 2065467,
+      "sha256": "d9607ba3e2572ed795b3d5f29cad4570aeb59fefaf65246eda435c062633060e",
+      "display_id": 2,
+      "training_seed": 4,
+      "checkpoint_step": 4800,
+      "selection_rule": "original",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init3_rng2_step6000.pt",
+      "bytes": 2065467,
+      "sha256": "bb2113f023ee3642d24c12e1b32b322e9c481d9669a1dda5093a027ffe5b9f2c",
+      "display_id": 3,
+      "training_seed": 2,
+      "checkpoint_step": 6000,
+      "selection_rule": "original",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    },
+    {
+      "file": "pretrained/hbp/original/hbp_init4_rng6_step4800.pt",
+      "bytes": 2065467,
+      "sha256": "6536c5254a7602f05c5484153cb07a4700606f32ce262809d38fe5926febbc7f",
+      "display_id": 4,
+      "training_seed": 6,
+      "checkpoint_step": 4800,
+      "selection_rule": "original",
+      "teacher_sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
+    }
+  ],
+  "default_hbp_file": "pretrained/hbp/original/hbp_init1_rng3_step4400.pt",
+  "selection_rules": {
+    "original": "Earliest minimum case-averaged overall log10 MAE on 2024 development",
+    "area": "Earliest minimum Q area-weighted linear-column mean error on 2024 development"
+  },
+  "model_source_identity_sha256": "025d328533a22b952e0353ce1f3227ff7e77595f16049f340ede784e04d4f538",
+  "teacher_source_identity_sha256": "dae2726f929c3f2af6b2081c55c57d84def5518f8261a4df32d391f71ee59c1e"
+}

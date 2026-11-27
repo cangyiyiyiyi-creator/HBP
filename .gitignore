@@ -36,3 +36,6 @@ runs/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Author-supplied, checksummed pretrained state dictionaries are versioned.
+!pretrained/**/*.pt
