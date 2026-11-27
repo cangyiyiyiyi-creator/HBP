@@ -1,0 +1,114 @@
+{
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 423,
+      "sha256": "325a64762725c0884c0934178642aa708ecb90295be5aefa8f9c79419f4f4b3e"
+    },
+    {
+      "file": "INPUT_OUTPUT.md",
+      "bytes": 2945,
+      "sha256": "56c0eb1f81cc637ac8e33defb6cf092d467c709e2bf62ade1a6c93ee61800dc9"
+    },
+    {
+      "file": "LICENSE_STATUS.md",
+      "bytes": 495,
+      "sha256": "8c3bf0ceca4da1da4475cb0a370e8b39db3e02773380decfcdb52edbdee4d5bf"
+    },
+    {
+      "file": "README.md",
+      "bytes": 4628,
+      "sha256": "8e78cc3b8c7fdc48d2af7ca087ee33c16f13a06e71935b5cca2edcae610be829"
+    },
+    {
+      "file": "README_CN.md",
+      "bytes": 2872,
+      "sha256": "eb3db6cc4fdb58b56fb2a0a3a171e783000a5ca838f71ef20a8faf9a5e035dc7"
+    },
+    {
+      "file": "REPRODUCTION_SCOPE.md",
+      "bytes": 1281,
+      "sha256": "3036274734b722c6528ff386fab99c95fe49b36bb6005fccfa3275cf59ef5348"
+    },
+    {
+      "file": "SOURCE_IDENTITY.json",
+      "bytes": 956,
+      "sha256": "025d328533a22b952e0353ce1f3227ff7e77595f16049f340ede784e04d4f538"
+    },
+    {
+      "file": "TRAINING_RECIPE.md",
+      "bytes": 2759,
+      "sha256": "f59d21f11d47d5d0a38d0821d4c10017a7e0edb7933ac80b49f89bb7735235c8"
+    },
+    {
+      "file": "VERIFICATION.json",
+      "bytes": 958,
+      "sha256": "d41195b067be45ad9fa77dea0ab4e7854594da4e7a2084cc7a08a7ec3d5611e7"
+    },
+    {
+      "file": "cli.py",
+      "bytes": 4359,
+      "sha256": "3a2c861fec04b9cd1b5f789751b50a1106e5e152b99627a0ce71340a60d6159a"
+    },
+    {
+      "file": "configs/initializations.json",
+      "bytes": 453,
+      "sha256": "c545ecaf44dbe760861a6cc9f51562e386b5f311e75db2f9fb0ba2979cc8ab10"
+    },
+    {
+      "file": "hbp_source/geometry.py",
+      "bytes": 3653,
+      "sha256": "ddb0f8152215175d9e74cc806154907c64107e325351b488e16c2ea6a3257bec"
+    },
+    {
+      "file": "hbp_source/links_reference.py",
+      "bytes": 2393,
+      "sha256": "177a27a6202c2fbdeefde17169c9993fd51951f7b65c3bbb06241aa96037c38a"
+    },
+    {
+      "file": "hbp_source/model.py",
+      "bytes": 5557,
+      "sha256": "9a67248bdde9cdc96115f492881a8e5f050a49c8cecf58b91dc4c2861c72e577"
+    },
+    {
+      "file": "hbp_source/obct_guarded.py",
+      "bytes": 1885,
+      "sha256": "db5b37acd0d44fcc02259968e35794c2bac00c02caf84bf619fcdfeae4f196ce"
+    },
+    {
+      "file": "hbp_source/original.py",
+      "bytes": 15526,
+      "sha256": "225075a892cf043b08e73c364752920545c4ac759d689f33f2b6972dda52b7e0"
+    },
+    {
+      "file": "hbp_source/rfa_reference.py",
+      "bytes": 3735,
+      "sha256": "18b81de47bae77a2d8c71cdd5a6cd7afa56846ecd0adeb422e5d802d4cb9cb4c"
+    },
+    {
+      "file": "inputs.py",
+      "bytes": 2677,
+      "sha256": "84360e674ac43687e6d2272532efb5babd8be8a70cd7fa4ab35978e4e7ca7a59"
+    },
+    {
+      "file": "make_training_fixture.py",
+      "bytes": 1082,
+      "sha256": "f2dc2579378fb78e8ddf2f1394c5288b1acf813738102840c353c55f6bd1386f"
+    },
+    {
+      "file": "requirements.txt",
+      "bytes": 41,
+      "sha256": "f0c5b3362a80aea06ebb2b3e7e7525be76ea0ec05428463d97bf12fce641ee69"
+    },
+    {
+      "file": "train_prepared.py",
+      "bytes": 6754,
+      "sha256": "a053d1591f0a6ba2acaf2e22481c1f2eb785fd3f81ea639655597242bce6e5ba"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "seed_argument_semantics": "actual training RNG seed, not display initialization ID",
+  "default_training_seed": 3,
+  "initializations": [
+    {
+      "display_id": 0,
+      "training_seed": 0
+    },
+    {
+      "display_id": 1,
+      "training_seed": 3
+    },
+    {
+      "display_id": 2,
+      "training_seed": 4
+    },
+    {
+      "display_id": 3,
+      "training_seed": 2
+    },
+    {
+      "display_id": 4,
+      "training_seed": 6
+    }
+  ]
+}

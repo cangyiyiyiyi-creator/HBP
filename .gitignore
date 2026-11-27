@@ -1,0 +1,38 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# Local observations, trained models, and generated outputs
+data/
+weights/
+outputs/
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.nc
+*.h5
+*.hdf5
+*.zip
+*.log
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*credentials*
+*secrets*
+*.pem
+*.key
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

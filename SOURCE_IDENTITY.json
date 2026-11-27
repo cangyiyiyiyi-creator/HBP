@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "file": "hbp_source/geometry.py",
+      "sha256": "ddb0f8152215175d9e74cc806154907c64107e325351b488e16c2ea6a3257bec"
+    },
+    {
+      "file": "hbp_source/links_reference.py",
+      "sha256": "177a27a6202c2fbdeefde17169c9993fd51951f7b65c3bbb06241aa96037c38a"
+    },
+    {
+      "file": "hbp_source/model.py",
+      "sha256": "9a67248bdde9cdc96115f492881a8e5f050a49c8cecf58b91dc4c2861c72e577"
+    },
+    {
+      "file": "hbp_source/obct_guarded.py",
+      "sha256": "db5b37acd0d44fcc02259968e35794c2bac00c02caf84bf619fcdfeae4f196ce"
+    },
+    {
+      "file": "hbp_source/original.py",
+      "sha256": "225075a892cf043b08e73c364752920545c4ac759d689f33f2b6972dda52b7e0"
+    },
+    {
+      "file": "hbp_source/rfa_reference.py",
+      "sha256": "18b81de47bae77a2d8c71cdd5a6cd7afa56846ecd0adeb422e5d802d4cb9cb4c"
+    }
+  ],
+  "production_source_unchanged": true,
+  "trained_weights_included": false,
+  "real_data_included": false
+}

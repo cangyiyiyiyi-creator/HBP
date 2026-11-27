@@ -1,0 +1,40 @@
+{
+  "state": "PASS_RELOCATED_CPU_CUDA_TRAIN_INFER_RESUME_CHECKS",
+  "model_files_byte_identical": true,
+  "isolated_working_directory": true,
+  "no_workspace_PYTHONPATH": true,
+  "synthetic_only": true,
+  "checks": [
+    {
+      "check": "cpu_history_demo",
+      "exit_code": 0
+    },
+    {
+      "check": "gpu_full_model_demo",
+      "exit_code": 0
+    },
+    {
+      "check": "training_help",
+      "exit_code": 0
+    },
+    {
+      "check": "make_synthetic_fixture",
+      "exit_code": 0
+    },
+    {
+      "check": "four_step_training_seed6",
+      "exit_code": 0
+    },
+    {
+      "check": "strict_checkpoint_inference",
+      "exit_code": 0
+    },
+    {
+      "check": "restore_completed_run",
+      "exit_code": 0
+    }
+  ],
+  "training_check": "4 synthetic updates with actual RNG seed6; not a scientific run",
+  "checkpoint_restore_check": "Completed 4-update run restored; no further update requested",
+  "data_weights_results_included": false
+}
