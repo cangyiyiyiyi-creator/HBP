@@ -1,0 +1,56 @@
+{
+  "state": "PASS_MATCHING_TEACHER_ARCHITECTURE_AND_PREPARED_FEATURE_PIPELINE",
+  "checked_at": "2026-11-28T13:41:16.739129+08:00",
+  "environment": {
+    "python": "3.9.23",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pytorch": "2.8.0+cu128",
+    "gpu": "RTX 5080"
+  },
+  "weights_sha256_and_size_verified": 11,
+  "teacher_architecture_strict_cpu_load": true,
+  "hbp_strict_cpu_loads": 10,
+  "teacher_cuda_feature_generation": true,
+  "prepared_groups_bitwise_equal_to_archived": 14,
+  "channels": 99,
+  "hbp_cuda_forward_passes": 10,
+  "current_K_copy_exact": true,
+  "default_cli_prediction_bitwise_equal": true,
+  "real_data_used": false,
+  "scientific_accuracy_reproduced": false,
+  "checks": [
+    {
+      "check": "cpu_strict_teacher_and_all_hbp",
+      "exit_code": 0
+    },
+    {
+      "check": "synthetic49",
+      "exit_code": 0
+    },
+    {
+      "check": "teacher_cuda_generate",
+      "exit_code": 0
+    },
+    {
+      "check": "teacher_archived_generate",
+      "exit_code": 0
+    },
+    {
+      "check": "teacher_bitwise_equivalence",
+      "exit_code": 0
+    },
+    {
+      "check": "all_ten_hbp_cuda",
+      "exit_code": 0
+    },
+    {
+      "check": "default_cli_inference",
+      "exit_code": 0
+    },
+    {
+      "check": "default_cli_bitwise_equivalence",
+      "exit_code": 0
+    }
+  ]
+}

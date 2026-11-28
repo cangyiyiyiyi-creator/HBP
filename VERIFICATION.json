@@ -36,5 +36,7 @@
   ],
   "training_check": "4 synthetic updates with actual RNG seed6; not a scientific run",
   "checkpoint_restore_check": "Completed 4-update run restored; no further update requested",
-  "data_weights_results_included": false
+  "data_weights_results_included": false,
+  "teacher_source_followup": "TEACHER_VERIFICATION.json",
+  "teacher_structure_and_feature_generation_included": true
 }

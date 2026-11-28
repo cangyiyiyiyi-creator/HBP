@@ -11,6 +11,76 @@
       "sha256": "ab11c685e271c73a147074a65473d2ff196ffc90cd7ddaf02be662ba158c9e50"
     },
     {
+      "file": "INPUT_OUTPUT.md",
+      "bytes": 2945,
+      "sha256": "56c0eb1f81cc637ac8e33defb6cf092d467c709e2bf62ade1a6c93ee61800dc9"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1073,
+      "sha256": "ece98191c9c5fb75bb7850244d986f76ebe742286f83935faa0bf48a68ba7442"
+    },
+    {
+      "file": "LICENSE_STATUS.md",
+      "bytes": 390,
+      "sha256": "2fbed5c410d006137bccce398cd878021072e73f118cc38d40500465c5b166f8"
+    },
+    {
+      "file": "README.md",
+      "bytes": 6642,
+      "sha256": "aea13d187f388b4eb8cc24242e07cb0d22b46b45b909fc3ab20b042a4fa8eaf7"
+    },
+    {
+      "file": "README_CN.md",
+      "bytes": 3947,
+      "sha256": "cdb8a94b5be38641713c8ac8907bf354d4f704a0d41f51d29191233dca1f1d53"
+    },
+    {
+      "file": "REPRODUCTION_SCOPE.md",
+      "bytes": 2121,
+      "sha256": "af0bff3657323f73f743caeedfa246dbae5b1a291157d65629715a520afffd6c"
+    },
+    {
+      "file": "SOURCE_IDENTITY.json",
+      "bytes": 956,
+      "sha256": "025d328533a22b952e0353ce1f3227ff7e77595f16049f340ede784e04d4f538"
+    },
+    {
+      "file": "TEACHER_INPUT.md",
+      "bytes": 1923,
+      "sha256": "481077b55aa34bfec0018eaf0a3fa631c1ad09f389f59e5544d05e02858ff020"
+    },
+    {
+      "file": "TEACHER_SOURCE_IDENTITY.json",
+      "bytes": 767,
+      "sha256": "dae2726f929c3f2af6b2081c55c57d84def5518f8261a4df32d391f71ee59c1e"
+    },
+    {
+      "file": "TEACHER_VERIFICATION.json",
+      "bytes": 1319,
+      "sha256": "9c5a47b3f964b64052d9f0857cb210f432f20af3e47a7e893dc321d98089763a"
+    },
+    {
+      "file": "TRAINING_RECIPE.md",
+      "bytes": 2759,
+      "sha256": "f59d21f11d47d5d0a38d0821d4c10017a7e0edb7933ac80b49f89bb7735235c8"
+    },
+    {
+      "file": "VERIFICATION.json",
+      "bytes": 1077,
+      "sha256": "e6399fdc8fc34b0fde1994b5d0f1080ff695094a5eec80bdf448dd0e48b5e79d"
+    },
+    {
+      "file": "WEIGHTS_MANIFEST.json",
+      "bytes": 4832,
+      "sha256": "58ac275510784d024c7bec7047d09541107454241d60480896c176f6bc99a5e4"
+    },
+    {
+      "file": "WEIGHTS_VERIFICATION.json",
+      "bytes": 574,
+      "sha256": "822c6db962164e436c0ad9efb93335f9c7a062d039bd4ae7a85494375960f5ac"
+    },
+    {
       "file": "cli.py",
       "bytes": 4359,
       "sha256": "3a2c861fec04b9cd1b5f789751b50a1106e5e152b99627a0ce71340a60d6159a"
@@ -51,29 +121,19 @@
       "sha256": "18b81de47bae77a2d8c71cdd5a6cd7afa56846ecd0adeb422e5d802d4cb9cb4c"
     },
     {
-      "file": "INPUT_OUTPUT.md",
-      "bytes": 2945,
-      "sha256": "56c0eb1f81cc637ac8e33defb6cf092d467c709e2bf62ade1a6c93ee61800dc9"
-    },
-    {
       "file": "inputs.py",
       "bytes": 2677,
       "sha256": "84360e674ac43687e6d2272532efb5babd8be8a70cd7fa4ab35978e4e7ca7a59"
     },
     {
-      "file": "LICENSE",
-      "bytes": 1073,
-      "sha256": "ece98191c9c5fb75bb7850244d986f76ebe742286f83935faa0bf48a68ba7442"
-    },
-    {
-      "file": "LICENSE_STATUS.md",
-      "bytes": 390,
-      "sha256": "2fbed5c410d006137bccce398cd878021072e73f118cc38d40500465c5b166f8"
-    },
-    {
       "file": "make_training_fixture.py",
       "bytes": 1082,
       "sha256": "f2dc2579378fb78e8ddf2f1394c5288b1acf813738102840c353c55f6bd1386f"
+    },
+    {
+      "file": "pretrained/README.md",
+      "bytes": 2280,
+      "sha256": "15bb04c69f682ee5b25482100f9ef5a7f3ff28b5f21c0af3a733b4fc21698798"
     },
     {
       "file": "pretrained/hbp/area/hbp_init0_rng0_step5400.pt",
@@ -126,29 +186,9 @@
       "sha256": "6536c5254a7602f05c5484153cb07a4700606f32ce262809d38fe5926febbc7f"
     },
     {
-      "file": "pretrained/README.md",
-      "bytes": 2280,
-      "sha256": "15bb04c69f682ee5b25482100f9ef5a7f3ff28b5f21c0af3a733b4fc21698798"
-    },
-    {
       "file": "pretrained/teacher/teacher_step7000.pt",
       "bytes": 2119105,
       "sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
-    },
-    {
-      "file": "README.md",
-      "bytes": 5875,
-      "sha256": "7df7f50ef49479d564a03ccc45915818dcc2395b2e391601a35094de6928c444"
-    },
-    {
-      "file": "README_CN.md",
-      "bytes": 3255,
-      "sha256": "1d00fea7417b19763d403f87a2af4c9bdea58a2de72e59e2b3d9324734f4ce24"
-    },
-    {
-      "file": "REPRODUCTION_SCOPE.md",
-      "bytes": 2058,
-      "sha256": "8870de957d9365e7df6ebe5a82bdda26f5effbffda07e405bf4d31743c8c0b92"
     },
     {
       "file": "requirements.txt",
@@ -156,14 +196,34 @@
       "sha256": "f0c5b3362a80aea06ebb2b3e7e7525be76ea0ec05428463d97bf12fce641ee69"
     },
     {
-      "file": "SOURCE_IDENTITY.json",
-      "bytes": 956,
-      "sha256": "025d328533a22b952e0353ce1f3227ff7e77595f16049f340ede784e04d4f538"
+      "file": "teacher_generate.py",
+      "bytes": 2437,
+      "sha256": "97645cb685831b5ab0525bea026914f74ff3ce6c5d93da3905402990519231d4"
     },
     {
-      "file": "TEACHER_INPUT.md",
-      "bytes": 2232,
-      "sha256": "07a94713bcedf1efa50db3abbf0822327e3957f8547d06ed812994df575f5eaf"
+      "file": "teacher_source/input_contract.py",
+      "bytes": 1353,
+      "sha256": "8f06aff9ff0587d9429033dc954e2ade2731dabfa4147a49e311dca1961ead7b"
+    },
+    {
+      "file": "teacher_source/io_helpers.py",
+      "bytes": 2520,
+      "sha256": "8c8a0e6ce41fcde6506f9e4b4fc2c7a107f8ccfe97944f47a6927715db7c1a69"
+    },
+    {
+      "file": "teacher_source/legacy_ops.py",
+      "bytes": 4397,
+      "sha256": "857af55a2224dfe79d32242efbeef403b41a598aab1737e044512226f94bdf33"
+    },
+    {
+      "file": "teacher_source/network.py",
+      "bytes": 1169,
+      "sha256": "45eea5a84c5fa4754e0e72c5d4705c5966b952f4d0529ad6947526d8d8af5902"
+    },
+    {
+      "file": "teacher_source/teacher.py",
+      "bytes": 2996,
+      "sha256": "c9eed4ae425175f7ef4208a0224f0c1526fd56ff3a413aa9efea0e1fcba4ad30"
     },
     {
       "file": "train_prepared.py",
@@ -171,29 +231,9 @@
       "sha256": "a053d1591f0a6ba2acaf2e22481c1f2eb785fd3f81ea639655597242bce6e5ba"
     },
     {
-      "file": "TRAINING_RECIPE.md",
-      "bytes": 2759,
-      "sha256": "f59d21f11d47d5d0a38d0821d4c10017a7e0edb7933ac80b49f89bb7735235c8"
-    },
-    {
-      "file": "VERIFICATION.json",
-      "bytes": 958,
-      "sha256": "d41195b067be45ad9fa77dea0ab4e7854594da4e7a2084cc7a08a7ec3d5611e7"
-    },
-    {
       "file": "verify_weights.py",
-      "bytes": 3028,
-      "sha256": "e4cf16fb9a24a3fb503063edf9a29eeb670572d4ec1a99be1daf5f25624a99b4"
-    },
-    {
-      "file": "WEIGHTS_MANIFEST.json",
-      "bytes": 4832,
-      "sha256": "58ac275510784d024c7bec7047d09541107454241d60480896c176f6bc99a5e4"
-    },
-    {
-      "file": "WEIGHTS_VERIFICATION.json",
-      "bytes": 405,
-      "sha256": "87bde31012d42a5e7df334225870137e83131ee3dab6d319aaead700e6784b9b"
+      "bytes": 2950,
+      "sha256": "45877e429c70fdb7e66fb49fff04eafb34a598cd58662dd8c91c898b67872822"
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "file": "teacher_source/network.py",
+      "sha256": "45eea5a84c5fa4754e0e72c5d4705c5966b952f4d0529ad6947526d8d8af5902"
+    },
+    {
+      "file": "teacher_source/teacher.py",
+      "sha256": "c9eed4ae425175f7ef4208a0224f0c1526fd56ff3a413aa9efea0e1fcba4ad30"
+    },
+    {
+      "file": "teacher_source/legacy_ops.py",
+      "sha256": "857af55a2224dfe79d32242efbeef403b41a598aab1737e044512226f94bdf33"
+    },
+    {
+      "file": "teacher_source/io_helpers.py",
+      "sha256": "8c8a0e6ce41fcde6506f9e4b4fc2c7a107f8ccfe97944f47a6927715db7c1a69"
+    },
+    {
+      "file": "teacher_source/input_contract.py",
+      "sha256": "8f06aff9ff0587d9429033dc954e2ade2731dabfa4147a49e311dca1961ead7b"
+    }
+  ],
+  "original_numerics_unchanged": true
+}

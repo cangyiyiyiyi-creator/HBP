@@ -1,62 +1,66 @@
-"""Verify packaged weight hashes and optionally load tensors safely on CPU."""
+"""Verify included weight hashes; optionally load every tensor state strictly on CPU."""
+from pathlib import Path
 import argparse
 import hashlib
 import json
-from pathlib import Path
 import sys
 
-ROOT = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as stream:
+        for block in iter(lambda: stream.read(4 << 20), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def checked_path(row):
+    path = (HERE / row['file']).resolve()
+    path.relative_to(HERE.resolve())
+    if not path.is_file() or path.stat().st_size != row['bytes'] or digest(path) != row['sha256']:
+        raise ValueError('Weight identity mismatch: ' + row['file'])
+    return path
+
+
+def verify_sources():
+    manifest = json.loads((HERE / 'WEIGHTS_MANIFEST.json').read_text())
+    for name, field in [('SOURCE_IDENTITY.json', 'model_source_identity_sha256'), ('TEACHER_SOURCE_IDENTITY.json', 'teacher_source_identity_sha256')]:
+        if digest(HERE / name) != manifest[field]:
+            raise ValueError('Source manifest binding mismatch: ' + name)
+        for row in json.loads((HERE / name).read_text())['files']:
+            if digest(HERE / row['file']) != row['sha256']:
+                raise ValueError('Source identity mismatch: ' + row['file'])
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--load', action='store_true',
-                        help='Load with weights_only=True and strictly check all HBP state dictionaries.')
+    parser.add_argument('--load', action='store_true', help='Strictly load all teacher/HBP state dictionaries on CPU')
     args = parser.parse_args()
-    manifest = json.loads((ROOT / 'WEIGHTS_MANIFEST.json').read_text(encoding='utf8'))
-    records = [('teacher', manifest['teacher'])] + [('hbp', row) for row in manifest['hbp']]
-    source_file = ROOT / 'SOURCE_IDENTITY.json'
-    source_hash = hashlib.sha256(source_file.read_bytes()).hexdigest()
-    if source_hash != manifest['model_source_identity_sha256']:
-        raise ValueError('Source-identity manifest does not match the weight package')
-    for row in json.loads(source_file.read_text(encoding='utf8'))['files']:
-        if hashlib.sha256((ROOT / row['file']).read_bytes()).hexdigest() != row['sha256']:
-            raise ValueError('Model source mismatch: ' + row['file'])
-    model = None
+    manifest = json.loads((HERE / 'WEIGHTS_MANIFEST.json').read_text())
+    verify_sources()
+    rows = [manifest['teacher']] + manifest['hbp']
+    paths = [checked_path(row) for row in rows]
+    loaded = []
     if args.load:
         import torch
-        sys.path.insert(0, str(ROOT / 'hbp_source'))
+        torch.set_num_threads(2)
+        sys.path.insert(0, str(HERE / 'hbp_source'))
         from model import Model
-        model = Model().cpu()
-    checks = []
-    for kind, record in records:
-        path = (ROOT / record['file']).resolve()
-        if ROOT not in path.parents:
-            raise ValueError('Weight path leaves the repository')
-        data = path.read_bytes()
-        if len(data) != record['bytes'] or hashlib.sha256(data).hexdigest() != record['sha256']:
-            raise ValueError('Weight integrity mismatch: ' + record['file'])
-        check = {'file': record['file'], 'bytes': len(data), 'sha256_verified': True}
-        if args.load:
+        sys.path.insert(0, str(HERE / 'teacher_source'))
+        from teacher import FrozenTeacher
+        for i, (row, path) in enumerate(zip(rows, paths)):
             state = torch.load(path, map_location='cpu', weights_only=True)
-            if not isinstance(state, dict) or not state:
-                raise ValueError('Expected a nonempty state dictionary: ' + record['file'])
-            if not all(isinstance(key, str) and isinstance(value, torch.Tensor)
-                       for key, value in state.items()):
-                raise ValueError('Expected named tensors only: ' + record['file'])
-            if not all(torch.isfinite(value).all().item() for value in state.values()):
-                raise ValueError('Nonfinite parameter: ' + record['file'])
-            check['tensors_finite'] = True
-            check['tensor_count'] = len(state)
-            if kind == 'hbp':
-                model.load_state_dict(state, strict=True)
-                check['strict_hbp_load'] = True
-            else:
-                check['teacher_architecture_load_tested'] = False
-        checks.append(check)
-    print(json.dumps({'weights': len(checks), 'checks': checks,
-                      'teacher_architecture_source_included': False,
-                      'full_cuda_inference_tested': False}, indent=2))
+            if not isinstance(state, dict) or not state or not all(torch.is_tensor(v) and torch.isfinite(v).all() for v in state.values()):
+                raise ValueError('Expected finite tensor state dictionary: ' + row['file'])
+            model = FrozenTeacher() if i == 0 else Model()
+            model.load_state_dict(state, strict=True)
+            if not all(torch.equal(model.state_dict()[k], v) for k, v in state.items()):
+                raise ValueError('Loaded tensor differs: ' + row['file'])
+            loaded.append(dict(file=row['file'], tensors=len(state), parameters=sum(p.numel() for p in model.parameters())))
+    print(json.dumps(dict(state='PASS', weight_files=len(paths), sha256_verified=True,
+        source_identity_verified=True, strict_cpu_load=args.load, loaded=loaded)), flush=True)
 
 
 if __name__ == '__main__':

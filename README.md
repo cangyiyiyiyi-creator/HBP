@@ -76,10 +76,17 @@ The repository includes the frozen step-7000 teacher and ten HBP state dictionar
 ```sh
 # No PyTorch required: check all eleven files and the HBP source identity.
 python -B verify_weights.py
-# CPU: safely load all files, check finite tensors and strictly load all ten HBP models.
+# CPU: safely load all files, check finite tensors and strictly load the teacher plus all ten HBP models.
 python -B verify_weights.py --load
 ```
 
-The teacher state dictionary is verified as a tensor archive. The original teacher architecture and feature-generation implementation are not part of this repository snapshot, so the verifier does not claim teacher forward-pass equivalence. See [TEACHER_INPUT.md](TEACHER_INPUT.md).
+The matching teacher architecture and feature-generation implementation are included: [teacher definition](teacher_source/teacher.py), [U-Net](teacher_source/network.py), [feature operations](teacher_source/legacy_ops.py), and [prepared-input generation CLI](teacher_generate.py). `verify_weights.py --load` strictly loads the teacher and every HBP checkpoint. The teacher takes four model arguments; the complete prepared interface also carries `extra_climate` and coordinates for derived feature construction.
+
+```sh
+python -B teacher_generate.py --input prepared49.npz --output prepared99.npz
+python -B cli.py infer --input prepared99.npz --weights pretrained/hbp/original/hbp_init1_rng3_step4400.pt --output prediction.npz
+```
+
+See [TEACHER_INPUT.md](TEACHER_INPUT.md) for the five prepared groups, coordinates and units. The published path retains the frozen sliding-window and blending operations. Its fourteen outputs were checked against the archived generator on synthetic inputs, and all ten supplied HBP checkpoints were exercised on the resulting tensors. [Verification record](TEACHER_VERIFICATION.json).
 
 Code and the supplied weights are distributed under the [MIT License](LICENSE). Real observations, prepared cases and experiment outputs are not included. See [REPRODUCTION_SCOPE.md](REPRODUCTION_SCOPE.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md).

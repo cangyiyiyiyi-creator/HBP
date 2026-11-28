@@ -8,5 +8,7 @@
   "teacher_architecture_load_tested": false,
   "full_cuda_inference_tested": false,
   "scientific_accuracy_reproduced": false,
-  "method": "python -B verify_weights.py --load"
+  "method": "python -B verify_weights.py --load",
+  "scope": "Historical tensor-only CPU audit before the teacher implementation was added; retained as performed.",
+  "teacher_implementation_followup": "TEACHER_VERIFICATION.json"
 }

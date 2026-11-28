@@ -68,5 +68,12 @@ python -B verify_weights.py --load
 ```
 
 Code and the supplied weights use the MIT License. Real observations and prepared
-cases are not included. The matching upstream teacher architecture and generation
-code still need to be supplied; see `TEACHER_INPUT.md` for the exact boundary.
+cases are not included. 已补齐正式teacher7000的结构与特征生成程序：`teacher_source/teacher.py`、`teacher_source/network.py`、`teacher_source/legacy_ops.py`及根目录`teacher_generate.py`。该教师在7200步预算内选中7000步，所有HBP初始化共享同一教师。
+
+```sh
+python -B verify_weights.py --load
+python -B teacher_generate.py --input prepared49.npz --output prepared99.npz
+python -B cli.py infer --input prepared99.npz --weights pretrained/hbp/original/hbp_init1_rng3_step4400.pt --output prediction.npz
+```
+
+`prepared49.npz`包含五组准备输入及经纬度；其中四组进入教师网络，`extra_climate`与坐标参与派生特征构建。完整合同见`TEACHER_INPUT.md`。输出为HBP所需的十四组99通道输入。本地合成输入上与封存生成器逐位一致，10个HBP权重均通过CUDA前向和K上精确保留核验；记录见`TEACHER_VERIFICATION.json`。
