@@ -77,3 +77,8 @@ python -B cli.py infer --input prepared99.npz --weights pretrained/hbp/original/
 ```
 
 `prepared49.npz`包含五组准备输入及经纬度；其中四组进入教师网络，`extra_climate`与坐标参与派生特征构建。完整合同见`TEACHER_INPUT.md`。输出为HBP所需的十四组99通道输入。本地合成输入上与封存生成器逐位一致，10个HBP权重均通过CUDA前向和K上精确保留核验；记录见`TEACHER_VERIFICATION.json`。
+
+
+## Fixed experiment inputs and reproducibility
+
+The exact train/dev/test registry (1,920/647/974 cases), packed K/Q masks, input verification, batch teacher generation, CUDA prediction and original-linear-reference scoring are documented in [repro/README.md](repro/README.md). See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for the actual data-access status; real arrays have been assembled locally and are not publicly hosted. The original `xs[0]` contains spatially interpolated values outside K; these values must be preserved.

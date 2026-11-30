@@ -39,3 +39,6 @@ Thumbs.db
 
 # Author-supplied, checksummed pretrained state dictionaries are versioned.
 !pretrained/**/*.pt
+
+# Version only the fixed experimental masks, not observed values.
+!repro/fixed_masks.npz

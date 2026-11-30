@@ -7,8 +7,13 @@
     },
     {
       "file": ".gitignore",
-      "bytes": 561,
-      "sha256": "ab11c685e271c73a147074a65473d2ff196ffc90cd7ddaf02be662ba158c9e50"
+      "bytes": 651,
+      "sha256": "bb54b37b79326eb49e8820fcaf77a9e348f4e49dfa5aef930ce2b1aab3b71ed6"
+    },
+    {
+      "file": "DATA_AVAILABILITY.md",
+      "bytes": 3208,
+      "sha256": "d960f2aa28a8ce4d543960bc546b79cdc793d769289ca874a2fb543c97d2e769"
     },
     {
       "file": "INPUT_OUTPUT.md",
@@ -27,18 +32,18 @@
     },
     {
       "file": "README.md",
-      "bytes": 6642,
-      "sha256": "aea13d187f388b4eb8cc24242e07cb0d22b46b45b909fc3ab20b042a4fa8eaf7"
+      "bytes": 7166,
+      "sha256": "734105cee65c2e972aa4c9e5ecff7715154c349104a25a0fdd4c63eb36f0523e"
     },
     {
       "file": "README_CN.md",
-      "bytes": 3947,
-      "sha256": "cdb8a94b5be38641713c8ac8907bf354d4f704a0d41f51d29191233dca1f1d53"
+      "bytes": 4482,
+      "sha256": "e0fea93f48731c9224514783afd9f6369852df28325c5993020f669013e377ec"
     },
     {
       "file": "REPRODUCTION_SCOPE.md",
-      "bytes": 2121,
-      "sha256": "af0bff3657323f73f743caeedfa246dbae5b1a291157d65629715a520afffd6c"
+      "bytes": 2688,
+      "sha256": "aba19f05f1cdf1ff9e8572c830448e847fa9940189ee23ba2f924253dd264f81"
     },
     {
       "file": "SOURCE_IDENTITY.json",
@@ -47,8 +52,8 @@
     },
     {
       "file": "TEACHER_INPUT.md",
-      "bytes": 1923,
-      "sha256": "481077b55aa34bfec0018eaf0a3fa631c1ad09f389f59e5544d05e02858ff020"
+      "bytes": 2085,
+      "sha256": "df6d8b8e2170b7d188d20f8c3cfcde4f203d37f845267a67c22b9e349285df94"
     },
     {
       "file": "TEACHER_SOURCE_IDENTITY.json",
@@ -191,14 +196,64 @@
       "sha256": "76859034c195818d9530ab5ce00f2385b190a0ac078b495261767b0c670dcf8a"
     },
     {
+      "file": "repro/README.md",
+      "bytes": 5325,
+      "sha256": "74b21a561b565a76601b3d36be01c38539ae71425450d71208e102306ce8f7f8"
+    },
+    {
+      "file": "repro/REAL_REPLAY_VERIFICATION.json",
+      "bytes": 1679,
+      "sha256": "c1de3e18e5e3ef5881bf3d166cf56fd18889e5117563da133256e8701e32b759"
+    },
+    {
+      "file": "repro/__init__.py",
+      "bytes": 89,
+      "sha256": "0534580218a3d96f54042520d9d557a56a70a538e9c6a8ec6b50fed86b414a60"
+    },
+    {
+      "file": "repro/cases.json",
+      "bytes": 11367206,
+      "sha256": "baf188d097b9ad1c66232cb3a1b7c3cb8dca90af73174775f55207699b8eb281"
+    },
+    {
+      "file": "repro/common.py",
+      "bytes": 3507,
+      "sha256": "5418fd00ef48a07a6c6d07f3adeacd7c62ec43d2d5533a614c039fae52970297"
+    },
+    {
+      "file": "repro/fixed_masks.npz",
+      "bytes": 10681667,
+      "sha256": "2e4e55ffcdaf75a90b89a318eebdc189e83e54924c947ec6c170d31c5894548a"
+    },
+    {
+      "file": "repro/predict.py",
+      "bytes": 2766,
+      "sha256": "53dc670b84f03ea791314758a0bd5990513f9d629b606161b6a46690c60ec37b"
+    },
+    {
+      "file": "repro/prepare_cases.py",
+      "bytes": 3341,
+      "sha256": "fa5603fedfb8df3048264a6bde9e7ee0395dd4c434bf0fe79820ca6fbfe56590"
+    },
+    {
+      "file": "repro/score.py",
+      "bytes": 2015,
+      "sha256": "4663850b2a067d77de8c6576afb024767e9ff36092f7d0845fe1644609703432"
+    },
+    {
+      "file": "repro/verify_dataset.py",
+      "bytes": 2086,
+      "sha256": "a1fd74720537a23252f2b06f8724049dd8f1d6b130bad73a1950f590fbfc7a77"
+    },
+    {
       "file": "requirements.txt",
       "bytes": 41,
       "sha256": "f0c5b3362a80aea06ebb2b3e7e7525be76ea0ec05428463d97bf12fce641ee69"
     },
     {
       "file": "teacher_generate.py",
-      "bytes": 2437,
-      "sha256": "97645cb685831b5ab0525bea026914f74ff3ce6c5d93da3905402990519231d4"
+      "bytes": 2291,
+      "sha256": "950439c410b007c93ab1b31040b76a3fe8e7dafe91a7c00424738f0abd7d4a11"
     },
     {
       "file": "teacher_source/input_contract.py",

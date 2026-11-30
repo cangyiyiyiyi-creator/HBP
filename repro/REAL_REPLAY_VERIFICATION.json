@@ -1,0 +1,61 @@
+{
+  "state": "PASS",
+  "real_teacher_replay_cases": 9,
+  "prepared99": [
+    {
+      "id": "ncp_2022-01-01_2022-01-30",
+      "split": "train",
+      "all_14_groups_bitwise_equal": true
+    },
+    {
+      "id": "yrd_2022-01-01_2022-01-13",
+      "split": "train",
+      "all_14_groups_bitwise_equal": true
+    },
+    {
+      "id": "yinchuan_helan_2022-01-01_2022-01-06",
+      "split": "train",
+      "all_14_groups_bitwise_equal": true
+    },
+    {
+      "id": "ncp_2024-01-02_2024-01-03",
+      "split": "dev",
+      "all_14_groups_bitwise_equal": true
+    },
+    {
+      "id": "yrd_2024-01-03_2024-01-02",
+      "split": "dev",
+      "all_14_groups_bitwise_equal": true
+    },
+    {
+      "id": "yinchuan_helan_2024-01-02_2024-01-12",
+      "split": "dev",
+      "all_14_groups_bitwise_equal": true
+    },
+    {
+      "id": "ncp_2025-01-01_2025-01-06",
+      "split": "test2025",
+      "all_14_groups_bitwise_equal": true
+    },
+    {
+      "id": "yrd_2025-01-01_2025-01-17",
+      "split": "test2025",
+      "all_14_groups_bitwise_equal": true
+    },
+    {
+      "id": "yinchuan_helan_2025-01-01_2025-01-14",
+      "split": "test2025",
+      "all_14_groups_bitwise_equal": true
+    }
+  ],
+  "prediction_replay_cases": 3,
+  "all_predictions_bitwise_equal_to_archives": true,
+  "all_five_metrics_equal_to_archived_case_metrics": true,
+  "standalone_teacher_cli_real_input_pass": true,
+  "all_3541_input_labels_masks_checked": true,
+  "exact_current_observation_preservation": true,
+  "new_training": false,
+  "new_scientific_comparison": false,
+  "full_test_scoring_rerun": false,
+  "scope": "Software/archive equivalence on fixed cases; not all-case numerical regeneration"
+}

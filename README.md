@@ -36,7 +36,7 @@ These examples check software execution and observation copying. Their synthetic
 python -B cli.py infer --input prepared_case.npz --weights selected_hbp.pt --output prediction.npz
 ```
 
-Provide a compatible HBP state dictionary and all fourteen prepared input groups described in [INPUT_OUTPUT.md](INPUT_OUTPUT.md). Weights are loaded with strict keys and `weights_only=True`. The input contains 99 channels, including frozen teacher features. The frozen teacher checkpoint is included in `pretrained/teacher/`. Teacher feature generation and native satellite preprocessing precede this interface; their implementation is not included in this snapshot. See [TEACHER_INPUT.md](TEACHER_INPUT.md). Output `prediction` has shape 1×H×W and represents log₁₀(C), where C is tropospheric NO₂ in units of 10¹⁵ molecules cm⁻². Current retained observations K are copied exactly.
+Provide a compatible HBP state dictionary and all fourteen prepared input groups described in [INPUT_OUTPUT.md](INPUT_OUTPUT.md). Weights are loaded with strict keys and `weights_only=True`. The input contains 99 channels, including frozen teacher features. The frozen teacher checkpoint is included in `pretrained/teacher/`. Use `teacher_generate.py` or the batch command in `repro/README.md` to generate these channels from the frozen prepared49 inputs. See [TEACHER_INPUT.md](TEACHER_INPUT.md). Output `prediction` has shape 1×H×W and represents log₁₀(C), where C is tropospheric NO₂ in units of 10¹⁵ molecules cm⁻². Current retained observations K are copied exactly.
 
 ## Training
 
@@ -90,3 +90,8 @@ python -B cli.py infer --input prepared99.npz --weights pretrained/hbp/original/
 See [TEACHER_INPUT.md](TEACHER_INPUT.md) for the five prepared groups, coordinates and units. The published path retains the frozen sliding-window and blending operations. Its fourteen outputs were checked against the archived generator on synthetic inputs, and all ten supplied HBP checkpoints were exercised on the resulting tensors. [Verification record](TEACHER_VERIFICATION.json).
 
 Code and the supplied weights are distributed under the [MIT License](LICENSE). Real observations, prepared cases and experiment outputs are not included. See [REPRODUCTION_SCOPE.md](REPRODUCTION_SCOPE.md) and [LICENSE_STATUS.md](LICENSE_STATUS.md).
+
+
+## Fixed experiment inputs and reproducibility
+
+The exact train/dev/test registry (1,920/647/974 cases), packed K/Q masks, input verification, batch teacher generation, CUDA prediction and original-linear-reference scoring are documented in [repro/README.md](repro/README.md). See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for the actual data-access status; real arrays have been assembled locally and are not publicly hosted. The original `xs[0]` contains spatially interpolated values outside K; these values must be preserved.

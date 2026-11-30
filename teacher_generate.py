@@ -35,8 +35,6 @@ def main():
     raw, lat, lon = load(args.input)
     if not np.isin(raw['xt'][19:26], [0, 1]).all():
         raise ValueError('History masks must be binary')
-    if np.any(raw['xs'][0][raw['xs'][1] == 0] != 0):
-        raise ValueError('Current observations must be zero outside K in prepared49 inputs')
     if not torch.cuda.is_available():
         raise RuntimeError('The frozen feature generation path requires CUDA')
     setup()

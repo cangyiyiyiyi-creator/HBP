@@ -14,7 +14,7 @@ The supplied teacher is selected update 7000 within a 7200-update budget, SHA256
 |lat|H|finite, strictly increasing|
 |lon|W|finite, strictly increasing|
 
-H and W must be at least 40. The five channel groups total 49 channels and must be finite. `xs[1]` is the nonempty binary current K mask; `xs[0]` contains current log-column observations (zero outside K). `xt[12:19]` contains seven history values in chronological order, oldest to newest; `xt[19:26]` contains matching binary masks. These are prepared covariates with the formal channel meanings, not arbitrary raw satellite arrays.
+H and W must be at least 40. The five channel groups total 49 channels and must be finite. `xs[1]` is the nonempty binary current K mask; `xs[0]` is the spatially interpolated current log-column field; on K it equals current observations, and outside K its interpolated values must be retained. Only the separate downstream `observed` group is zero-filled outside K. `xt[12:19]` contains seven history values in chronological order, oldest to newest; `xt[19:26]` contains matching binary masks. These are prepared covariates with the formal channel meanings, not arbitrary raw satellite arrays.
 
 The original feature generator evaluates 40×40 windows at stride 20 (including the last edge), in batches of 12, and blends overlapping outputs with the frozen edge weights. It produces the fourteen float32 groups / 99 channels specified in [INPUT_OUTPUT.md](INPUT_OUTPUT.md), with the teacher prediction, pre-copy-derived features and latent representation. It requires CUDA. It does not read labels or artificial query masks.
 
