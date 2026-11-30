@@ -81,4 +81,4 @@ python -B cli.py infer --input prepared99.npz --weights pretrained/hbp/original/
 
 ## Fixed experiment inputs and reproducibility
 
-The exact train/dev/test registry (1,920/647/974 cases), packed K/Q masks, input verification, batch teacher generation, CUDA prediction and original-linear-reference scoring are documented in [repro/README.md](repro/README.md). See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) for the actual data-access status; real arrays have been assembled locally and are not publicly hosted. The original `xs[0]` contains spatially interpolated values outside K; these values must be preserved.
+The exact train/dev/test registry (1,920/647/974 cases), packed K/Q masks, input verification, batch teacher generation, CUDA prediction and original-linear-reference scoring are documented in [repro/README.md](repro/README.md). 完整实验输入及标签可从 [HBP 数据 Release](https://github.com/cangyiyiyiyi-creator/HBP/releases/tag/hbp-data-20261130) 下载。数据来源与合并校验方法见 [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md)。 The original `xs[0]` contains spatially interpolated values outside K; these values must be preserved.

@@ -4,7 +4,7 @@ The complete registry contains 1,920 training cases (2022–2023), 647 developme
 
 ## Obtain the exact data
 
-A complete local archive of the five prepared input groups (49 channels), coordinates and original labels has been assembled and checked. It is separate from the public code repository because redistribution of the provider-supplied observational data has not been arranged. There is currently no public data-download URL. See [DATA_AVAILABILITY.md](../DATA_AVAILABILITY.md). An original-satellite portal alone cannot regenerate these particular provider-processed cases.
+Download the three archive parts, `HBP_DATA_MANIFEST.json` and `restore_archive.py` to the same folder from the [HBP data Release](https://github.com/cangyiyiyiyi-creator/HBP/releases/tag/hbp-data-20261130). Run `python restore_archive.py` to check their SHA256 hashes and reconstruct the ZIP. See [DATA_AVAILABILITY.md](../DATA_AVAILABILITY.md) for the sources and terms.
 
 After obtaining the matching authorized input archive, extract its `data/` directory. `inputs/{split}/{case_id}.npz` contains exactly `xs`, `xt`, `xc`, `extra`, `extra_climate`, `lat`, and `lon`; `labels/{split}/{case_id}.npz` contains `y`, `miss`, and, for 2025, the original `linear` reference. All observations/covariates are preserved as float32, labels retain original dtypes, and masks retain their original values. Coordinates increase with array indices. `xs[0]` is the interpolated current log field outside K and must NOT be zeroed there. The separate HBP `observed` group is zero-filled outside K by the published teacher output adapter.
 

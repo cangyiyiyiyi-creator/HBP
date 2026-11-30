@@ -12,8 +12,8 @@
     },
     {
       "file": "DATA_AVAILABILITY.md",
-      "bytes": 3208,
-      "sha256": "d960f2aa28a8ce4d543960bc546b79cdc793d769289ca874a2fb543c97d2e769"
+      "bytes": 3022,
+      "sha256": "e7b66cdc3e55cbe0a60d51d458366a4307d3ed0a8420951a4e1ce975f826f87c"
     },
     {
       "file": "INPUT_OUTPUT.md",
@@ -32,18 +32,18 @@
     },
     {
       "file": "README.md",
-      "bytes": 7166,
-      "sha256": "734105cee65c2e972aa4c9e5ecff7715154c349104a25a0fdd4c63eb36f0523e"
+      "bytes": 7246,
+      "sha256": "6f87c548647dd102236e2c14c66b9689ea4c3f2e58022912e15ac8e8ec52be7b"
     },
     {
       "file": "README_CN.md",
-      "bytes": 4482,
-      "sha256": "e0fea93f48731c9224514783afd9f6369852df28325c5993020f669013e377ec"
+      "bytes": 4554,
+      "sha256": "908eb43708d47ae0bc6b7010affaae9e8f44cf9a2062284ec1681eb06f63933c"
     },
     {
       "file": "REPRODUCTION_SCOPE.md",
-      "bytes": 2688,
-      "sha256": "aba19f05f1cdf1ff9e8572c830448e847fa9940189ee23ba2f924253dd264f81"
+      "bytes": 2753,
+      "sha256": "2b1d02ce74ca2ce5ec4fc389fc01712809f31446fecc5f631eada6f01474efd7"
     },
     {
       "file": "SOURCE_IDENTITY.json",
@@ -197,8 +197,8 @@
     },
     {
       "file": "repro/README.md",
-      "bytes": 5325,
-      "sha256": "74b21a561b565a76601b3d36be01c38539ae71425450d71208e102306ce8f7f8"
+      "bytes": 5226,
+      "sha256": "a4d5d0a5b966c20148dd295fd2b72281b0f4eb997b18009750f26ed1f4642745"
     },
     {
       "file": "repro/REAL_REPLAY_VERIFICATION.json",
